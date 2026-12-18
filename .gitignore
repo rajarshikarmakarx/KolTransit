@@ -3,3 +3,5 @@ schema.json
 commit.txt
 raw
 cleaned
+__pycache__
+.idea
