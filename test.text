@@ -1,0 +1,13 @@
+var routes = [
+    "E-36 Spl: Barast to Santragachi via VIP [via:  Barasat Chapadali More, Madhyamgram, Doltala More, BT College, Michael Nagar, Birati More, Airport 3no., Airport 1no., Kaikhali, Haldirams, Tegharia, Baguiati, Kestopur, Dumdum Park, Laketown, Sreebhumi, Ultadanga, Kankurgachi, Maniktala, Vivekananda Road, Girish Park, MG Road, Central Metro, Lalbazar, Dalhousie, Esplanade, Park Street, Maidan Metro, Rabindra Sadan, PTS More, Vidyasagar Setu, Carry Road, Belepole, Baksara, Santragachi] : Coming Soon : bus_main/e36spl.jpg",
+    "E-36A Shuttle: Habra Depot to Park Circus [via: Habra Depot, Ashoknagar Station, Khosdelpur, Guma Chowmatha, Bira Chowmatha, Duttapukur, Bamangachi, Barasat Chapadali More, Madhyamgram, BT College, Birati More,  Airport 1no., Kaikhali, Haldirams, Chinar Park, City Center 2, Akankha More, Nababpur, Eco Park, Narkelbagan, Axis Mall, Newtown, DLF 1, College More, SDF More, Nicco Park, Chingrighata, Mathpukur, Science City, Topsia More, Park Circus] : Coming Soon : bus_main/e36a.jpg"
+    "Amta to Airport 1no.:Amta to Airport 1no. [via:Amta,Panpur More, Ranihati, Dhulagarh, Alampur, Jalan Gate, Ankurhati, Nibra More, Salap More, Kona More, Rajchandrapur, Ballyhalt, Dakshineshwar, Dunlop Bridge, Mathkal, Durganagar, Airport 3no.,Airport 1no.] : Coming Soon : bus_main/Amta_to_Airport_1no.jpg",
+    "Amta to Esplanade:Amta to Esplanade [via: Amta, Panpur More, Ranihati, Dhulagarh, Alampur, Jalan Gate, Ankurhati, Nibra More, Khejurtala, Garpa More, Santragachi, Baksara, Belepole, Carry Road, Vidyasagar Setu, PTS More, Rabindra Sadan, Maidan Metro, Park Street, Esplanade] : Coming Soon : bus_main/Amta_to_Esplanade.jpg",
+    "Amta to Mukundapur:Amta to Mukundapur [via:Amta,Panpur More, Ranihati, Dhulagarh, Alampur, Jalan Gate, Ankurhati, Nibra More, Khejurtala, Garpa More, Santragachi, Baksara, Belepole, Carry Road, Vidyasagar Setu, PTS More, Rabindra Sadan, Minto Park, Beckbagan, Park Circus, Topsia More, Science City, Uttar Panchannagram, VIP Bazar, Ruby Hospital, Kalikapur, EM Bypass,Mukundapur] : Coming Soon : bus_main/Amta_to_Mukundapur.jpg",
+    "C:Park Street to Howrah Maidan [via: Park Street, Esplanade, Eden Gardens, Babughat, Barabazar, Howrah Station, Howrah Maidan] : Coming Soon : bus_main/c.jpg", 
+    "12:(Shuttle) Badartala to Esplanade [via:Badartala,Rajabagan, Metiabruz, Bichali Ghat, Kamal Talkies, Ramnagar, Garden Reach, Babubazar, Khidderpore, Hastings, Fort William,Esplanade] : Coming Soon : bus_main/12.jpg",
+    
+
+
+]
+    
